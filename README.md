@@ -1,12 +1,16 @@
-# React + Vite
+# meetkapadia.vercel.app
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal site. React, Vite and three.js.
 
-Currently, two official plugins are available:
+- `src/content.js`: all the text. Edit this to update projects, roles and skills.
+- `src/gl/gem.js`: a brilliant-cut diamond defined by its facet planes.
+- `src/gl/scene.js`: the renderer. The diamond is ray traced in the fragment shader against those planes.
+- `src/gl/shapes.js`: the objects the point cloud turns into.
+- `resume/resume.html`: source of `public/Meet-Kapadia-Resume.pdf`. Print it to PDF after editing.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Archivo is used under the SIL Open Font License (`src/fonts/OFL.txt`).
